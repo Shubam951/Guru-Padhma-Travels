@@ -2,135 +2,200 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shubham Travels | Honda Amaze Cab Service</title>
-<style>
-* {
-  box-sizing: border-box;
-}
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f4f7fb;
-  color: #222;
-}
-header {
-  background: #102b46;
-  color: white;
-  text-align: center;
-  padding: 28px 15px;
-}
-header h1 {
-  margin: 0;
-  font-size: 32px;
-}
-header p {
-  margin-bottom: 0;
-}
-.hero {
-  background: linear-gradient(135deg,#164e75,#087e91);
-  color: white;
-  text-align: center;
-  padding: 65px 20px;
-}
-.hero h2 {
-  font-size: 30px;
-}
-.hero p {
-  font-size: 18px;
-}
-.btn {
-  display: inline-block;
-  background: #20b96b;
-  color: white;
-  padding: 14px 25px;
-  margin: 8px;
-  border-radius: 7px;
-  text-decoration: none;
-  font-weight: bold;
-}
-section {
-  padding: 30px 18px;
-  text-align: center;
-}
-section h2 {
-  color: #102b46;
-}
-.routes {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
-  gap: 15px;
-  max-width: 650px;
-  margin: 20px auto;
-}
-.route {
-  background: white;
-  padding: 22px 10px;
-  border-radius: 10px;
-  box-shadow: 0 2px 8px #ddd;
-  font-weight: bold;
-}
-.car {
-  background: white;
-  max-width: 600px;
-  margin: auto;
-  padding: 25px;
-  border-radius: 12px;
-}
-footer {
-  background: #102b46;
-  color: white;
-  text-align: center;
-  padding: 22px;
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Guru Padhma Travels</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #073b66, #087e9b);
+            color: white;
+            text-align: center;
+            padding: 45px 15px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 17px;
+        }
+
+        nav {
+            background: #052b49;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        section {
+            background: white;
+            margin: 20px auto;
+            padding: 25px;
+            width: 90%;
+            max-width: 850px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #073b66;
+            text-align: center;
+            margin-bottom: 18px;
+        }
+
+        .places {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px;
+        }
+
+        .place {
+            background: #eaf4fa;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .vehicles {
+            text-align: center;
+            font-size: 18px;
+        }
+
+        .contact {
+            background: #073b66;
+            color: white;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: white;
+        }
+
+        .contact a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            font-size: 21px;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .whatsapp {
+            display: inline-block;
+            background: #20b85a;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin: 8px;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #052b49;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
 </head>
+
 <body>
 
 <header>
-  <h1>SHUBHAM TRAVELS</h1>
-  <p>Your Journey, Our Responsibility</p>
+    <h1>GURU PADHMA TRAVELS</h1>
+    <p>Your Journey, Our Priority!</p>
+    <p>Safe • Comfortable • Reliable Travel Services</p>
 </header>
 
-<div class="hero">
-  <h2>Welcome to Shubham Travels</h2>
-  <p>Safe, Comfortable and Reliable Cab Service</p>
-  <p>Travel with our Honda Amaze</p>
-  <a class="btn" href="tel:9618422885">Call Now</a>
-  <a class="btn" href="https://wa.me/919618422885">WhatsApp Us</a>
-</div>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#vehicles">Vehicles</a>
+    <a href="#contact">Contact</a>
+</nav>
 
-<section>
-  <h2>Our Travel Routes</h2>
-  <p>We provide cab services to the following destinations.</p>
-  <div class="routes">
-    <div class="route">📍 Tirupati</div>
-    <div class="route">📍 Chennai</div>
-    <div class="route">📍 Nellore</div>
-    <div class="route">📍 Bangalore</div>
-  </div>
+<section id="home">
+    <h2>Welcome to Guru Padhma Travels</h2>
+    <p style="text-align:center;">
+        We provide comfortable and reliable travel services
+        for family trips, temple visits and outstation journeys.
+        Travel with us and enjoy a pleasant journey!
+    </p>
 </section>
 
-<section>
-  <h2>Our Vehicle</h2>
-  <div class="car">
-    <h3>🚘 Honda Amaze</h3>
-    <p>Comfortable cab service for your family and travel needs.</p>
-  </div>
+<section id="destinations">
+    <h2>Our Travel Destinations</h2>
+
+    <div class="places">
+        <div class="place">Tirupati</div>
+        <div class="place">Chennai</div>
+        <div class="place">Nellore</div>
+        <div class="place">Bangalore</div>
+        <div class="place">Arunachalam</div>
+        <div class="place">Kanipakam</div>
+        <div class="place">Sri Kalahasti</div>
+        <div class="place">Sri Puram Golden Temple</div>
+    </div>
 </section>
 
-<section>
-  <h2>Contact Us</h2>
-  <p>Book your journey with Shubham Travels.</p>
-  <h3>📞 9618422885</h3>
-  <a class="btn" href="tel:9618422885">Call for Booking</a>
-  <a class="btn" href="https://wa.me/919618422885">Book on WhatsApp</a>
+<section id="vehicles">
+    <h2>Our Vehicles</h2>
+
+    <div class="vehicles">
+        <p>Honda Amaze Available</p>
+        <p>All Types of Vehicles Available</p>
+        <p>Choose the right vehicle for your journey.</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+
+    <p>For bookings and enquiries, contact us:</p>
+
+    <a href="tel:+918328016559">+91 83280 16559</a>
+
+    <a href="tel:+919912155591">+91 99121 55591</a>
+
+    <a class="whatsapp"
+       href="https://wa.me/918328016559">
+       WhatsApp Us
+    </a>
+
+    <a class="whatsapp"
+       href="https://wa.me/919912155591">
+       WhatsApp Us
+    </a>
 </section>
 
 <footer>
-  <p>© 2026 Shubham Travels</p>
-  <p>Honda Amaze Cab Service</p>
+    <p>© 2026 Guru Padhma Travels</p>
+    <p>Thank you for choosing us!</p>
 </footer>
 
 </body>
