@@ -2,126 +2,135 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shubam Travels | Gudur</title>
 
-    <title>Guru Padhma Travels</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f7fa;
-            color: #333;
-            line-height: 1.6;
-        }
+header {
+    background: #073b66;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
 
-        header {
-            background: linear-gradient(135deg, #073b66, #087e9b);
-            color: white;
-            text-align: center;
-            padding: 45px 15px;
-        }
+header h1 {
+    font-size: 32px;
+}
 
-        header h1 {
-            font-size: 34px;
-            margin-bottom: 10px;
-        }
+header p {
+    margin-top: 8px;
+}
 
-        nav {
-            background: #052b49;
-            padding: 15px;
-            text-align: center;
-        }
+nav {
+    background: #052b49;
+    text-align: center;
+    padding: 13px;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 10px;
-            font-weight: bold;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
 
-        section {
-            background: white;
-            margin: 20px auto;
-            padding: 25px;
-            width: 90%;
-            max-width: 850px;
-            border-radius: 12px;
-            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
-        }
+.hero {
+    background: linear-gradient(135deg, #0b5685, #168c9d);
+    color: white;
+    text-align: center;
+    padding: 65px 15px;
+}
 
-        h2 {
-            color: #073b66;
-            text-align: center;
-            margin-bottom: 18px;
-        }
+.hero h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
 
-        .places {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-            gap: 12px;
-        }
+section {
+    padding: 35px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
 
-        .place {
-            background: #eaf4fa;
-            padding: 15px;
-            text-align: center;
-            border-radius: 8px;
-            font-weight: bold;
-        }
+section h2 {
+    text-align: center;
+    color: #073b66;
+    margin-bottom: 22px;
+}
 
-        .vehicles {
-            text-align: center;
-            font-size: 18px;
-        }
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
 
-        .contact {
-            background: #073b66;
-            color: white;
-            text-align: center;
-        }
+.item {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px #00000012;
+    font-weight: bold;
+}
 
-        .contact h2 {
-            color: white;
-        }
+.contact {
+    background: #e4f2f8;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+}
 
-        .contact a {
-            display: block;
-            color: white;
-            text-decoration: none;
-            font-size: 20px;
-            margin: 15px;
-            font-weight: bold;
-        }
+.contact p {
+    margin: 12px;
+    font-size: 17px;
+}
 
-        .whatsapp {
-            display: inline-block !important;
-            background: #20b85a;
-            padding: 12px 22px;
-            border-radius: 8px;
-        }
+.contact a {
+    color: #075c91;
+    text-decoration: none;
+    font-weight: bold;
+}
 
-        footer {
-            background: #052b49;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-    </style>
+.call {
+    display: inline-block;
+    background: #07864c;
+    color: white !important;
+    padding: 12px 22px;
+    border-radius: 7px;
+    margin: 8px;
+    text-decoration: none;
+}
+
+footer {
+    background: #052b49;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+</style>
 </head>
 
 <body>
 
 <header>
-    <h1>GURU PADHMA TRAVELS</h1>
-    <h3>Your Journey, Our Priority!</h3>
-    <p>Safe • Comfortable • Reliable Travel Services</p>
+    <h1>SHUBAM TRAVELS</h1>
+    <p>Your Journey, Our Responsibility</p>
+    <p>Safe • Comfortable • Reliable Travel</p>
 </header>
 
 <nav>
@@ -131,68 +140,57 @@
     <a href="#contact">Contact</a>
 </nav>
 
-<section id="home">
-    <h2>Welcome to Guru Padhma Travels</h2>
-
-    <p style="text-align:center;">
-        We provide comfortable and reliable travel services
-        for family trips, temple visits and outstation journeys.
-        Travel with us and enjoy a pleasant journey!
-    </p>
-</section>
+<div class="hero" id="home">
+    <h2>Welcome to Shubam Travels</h2>
+    <p>Book your comfortable journey with us.</p>
+    <p>Local and Outstation Travel Services</p>
+</div>
 
 <section id="destinations">
-    <h2>Our Travel Destinations</h2>
-
-    <div class="places">
-        <div class="place">Tirupati</div>
-        <div class="place">Chennai</div>
-        <div class="place">Nellore</div>
-        <div class="place">Bangalore</div>
-        <div class="place">Arunachalam</div>
-        <div class="place">Kanipakam</div>
-        <div class="place">Sri Kalahasti</div>
-        <div class="place">Sri Puram Golden Temple</div>
+    <h2>Our Popular Destinations</h2>
+    <div class="grid">
+        <div class="item">Tirupati</div>
+        <div class="item">Chennai</div>
+        <div class="item">Nellore</div>
+        <div class="item">Bangalore</div>
+        <div class="item">Arunachalam</div>
+        <div class="item">Kanipakam</div>
+        <div class="item">Sri Kalahasti</div>
+        <div class="item">Sripuram Golden Temple</div>
     </div>
 </section>
 
 <section id="vehicles">
-    <h2>Our Vehicles</h2>
+    <h2>Our Available Vehicles</h2>
+    <div class="grid">
+        <div class="item">Honda Amaze</div>
+        <div class="item">Sedan Cars</div>
+        <div class="item">SUV Vehicles</div>
+        <div class="item">Other Vehicle Options</div>
+    </div>
+    <p style="text-align:center; margin-top:20px;">
+        All types of vehicles are available.
+        Contact us for bookings.
+    </p>
+</section>
 
-    <div class="vehicles">
-        <p>Honda Amaze Available</p>
-        <p>All Types of Vehicles Available</p>
-        <p>Choose the right vehicle for your journey.</p>
+<section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact">
+        <p><strong>SHUBAM TRAVELS</strong></p>
+        <p>📍 Gudur - 524101, Andhra Pradesh, India</p>
+
+        <p>📞 +91 83280 16559</p>
+        <a class="call" href="tel:+918328016559">Call Now</a>
+
+        <p>📞 +91 99121 55591</p>
+        <a class="call" href="tel:+919912155591">Call Now</a>
     </div>
 </section>
 
-<section id="contact" class="contact">
-    <h2>Contact Us</h2>
-
-    <p>For bookings and enquiries, contact us:</p>
-
-    <a href="tel:+918328016559">
-        +91 83280 16559
-    </a>
-
-    <a href="tel:+919618422885">
-        +91 96184 22885
-    </a>
-
-    <a class="whatsapp"
-       href="https://wa.me/918328016559">
-       WhatsApp Booking 1
-    </a>
-
-    <a class="whatsapp"
-       href="https://wa.me/919618422885">
-       WhatsApp Booking 2
-    </a>
-</section>
-
 <footer>
-    <p>© 2026 Guru Padhma Travels</p>
-    <p>Thank you for choosing us!</p>
+    <p>© 2026 Shubam Travels. All Rights Reserved.</p>
+    <p>Gudur, Andhra Pradesh</p>
 </footer>
 
 </body>
