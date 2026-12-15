@@ -4,7 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shubam Travels | Gudur</title>
+
+<title>Guru Padhma Travels | Gudur</title>
 
 <style>
 * {
@@ -29,6 +30,7 @@ header {
 
 header h1 {
     font-size: 32px;
+    letter-spacing: 1px;
 }
 
 header p {
@@ -38,30 +40,34 @@ header p {
 nav {
     background: #052b49;
     text-align: center;
-    padding: 13px;
+    padding: 14px 5px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 0 12px;
+    margin: 0 10px;
     font-weight: bold;
 }
 
 .hero {
-    background: linear-gradient(135deg, #0b5685, #168c9d);
+    background: linear-gradient(135deg, #075078, #1596a5);
     color: white;
     text-align: center;
-    padding: 65px 15px;
+    padding: 75px 15px;
 }
 
 .hero h2 {
     font-size: 30px;
-    margin-bottom: 12px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin: 8px;
 }
 
 section {
-    padding: 35px 20px;
+    padding: 40px 20px;
     max-width: 1000px;
     margin: auto;
 }
@@ -69,28 +75,37 @@ section {
 section h2 {
     text-align: center;
     color: #073b66;
-    margin-bottom: 22px;
+    margin-bottom: 25px;
 }
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 15px;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 16px;
 }
 
 .item {
     background: white;
-    padding: 20px;
-    border-radius: 10px;
+    padding: 23px 15px;
+    border-radius: 12px;
     text-align: center;
-    box-shadow: 0 2px 8px #00000012;
     font-weight: bold;
+    box-shadow: 0 3px 10px #00000012;
+}
+
+.item:hover {
+    background: #e3f2fa;
+}
+
+.description {
+    text-align: center;
+    margin-top: 20px;
 }
 
 .contact {
     background: #e4f2f8;
     border-radius: 12px;
-    padding: 25px;
+    padding: 30px 15px;
     text-align: center;
 }
 
@@ -99,28 +114,39 @@ section h2 {
     font-size: 17px;
 }
 
-.contact a {
-    color: #075c91;
-    text-decoration: none;
-    font-weight: bold;
-}
-
 .call {
     display: inline-block;
     background: #07864c;
-    color: white !important;
-    padding: 12px 22px;
+    color: white;
+    padding: 12px 24px;
     border-radius: 7px;
     margin: 8px;
     text-decoration: none;
+    font-weight: bold;
 }
 
 footer {
     background: #052b49;
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 22px;
     margin-top: 30px;
+}
+
+@media(max-width: 500px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
 }
 </style>
 </head>
@@ -128,7 +154,7 @@ footer {
 <body>
 
 <header>
-    <h1>SHUBAM TRAVELS</h1>
+    <h1>GURU PADHMA TRAVELS</h1>
     <p>Your Journey, Our Responsibility</p>
     <p>Safe • Comfortable • Reliable Travel</p>
 </header>
@@ -137,17 +163,19 @@ footer {
     <a href="#home">Home</a>
     <a href="#destinations">Destinations</a>
     <a href="#vehicles">Vehicles</a>
-    <a href="#contact">Contact</a>
+    <a href="#contact">Contact Us</a>
 </nav>
 
 <div class="hero" id="home">
-    <h2>Welcome to Shubam Travels</h2>
-    <p>Book your comfortable journey with us.</p>
-    <p>Local and Outstation Travel Services</p>
+    <h2>Welcome to Guru Padhma Travels</h2>
+    <p>Enjoy a comfortable and safe journey with us.</p>
+    <p>Local, Outstation and Temple Trips Available</p>
+    <p>Bookings Available for All Destinations</p>
 </div>
 
 <section id="destinations">
     <h2>Our Popular Destinations</h2>
+
     <div class="grid">
         <div class="item">Tirupati</div>
         <div class="item">Chennai</div>
@@ -162,35 +190,43 @@ footer {
 
 <section id="vehicles">
     <h2>Our Available Vehicles</h2>
+
     <div class="grid">
         <div class="item">Honda Amaze</div>
         <div class="item">Sedan Cars</div>
         <div class="item">SUV Vehicles</div>
         <div class="item">Other Vehicle Options</div>
     </div>
-    <p style="text-align:center; margin-top:20px;">
+
+    <p class="description">
         All types of vehicles are available.
-        Contact us for bookings.
+        Contact us for bookings and vehicle details.
     </p>
 </section>
 
 <section id="contact">
     <h2>Contact Us</h2>
+
     <div class="contact">
-        <p><strong>SHUBAM TRAVELS</strong></p>
+        <h3>GURU PADHMA TRAVELS</h3>
+
         <p>📍 Gudur - 524101, Andhra Pradesh, India</p>
 
         <p>📞 +91 83280 16559</p>
-        <a class="call" href="tel:+918328016559">Call Now</a>
+        <a class="call" href="tel:+918328016559">
+            Call Now
+        </a>
 
         <p>📞 +91 99121 55591</p>
-        <a class="call" href="tel:+919912155591">Call Now</a>
+        <a class="call" href="tel:+919912155591">
+            Call Now
+        </a>
     </div>
 </section>
 
 <footer>
-    <p>© 2026 Shubam Travels. All Rights Reserved.</p>
-    <p>Gudur, Andhra Pradesh</p>
+    <p>© 2026 Guru Padhma Travels. All Rights Reserved.</p>
+    <p>Gudur, Andhra Pradesh - 524101</p>
 </footer>
 
 </body>
