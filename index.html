@@ -2,232 +2,352 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Guru Padhma Travels | Gudur</title>
+  <title>Guru Padhma Travels | Taxi Service in Gudur</title>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+  <meta name="description" content="Guru Padhma Travels in Gudur, Andhra Pradesh. Book comfortable trips to Tirupati, Chennai, Nellore, Bangalore and other destinations. Call us today.">
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f4f7fb;
-    color: #222;
-    line-height: 1.6;
-}
+  <meta name="keywords" content="Guru Padhma Travels, Gudur Travels, Taxi in Gudur, Gudur to Tirupati, Gudur to Chennai, Gudur to Nellore">
 
-header {
-    background: #073b66;
-    color: white;
-    text-align: center;
-    padding: 32px 15px;
-}
+  <meta name="author" content="Guru Padhma Travels">
 
-header h1 {
-    font-size: 32px;
-    letter-spacing: 1px;
-}
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
 
-header p {
-    margin-top: 8px;
-}
+    html {
+      scroll-behavior: smooth;
+    }
 
-nav {
-    background: #052b49;
-    text-align: center;
-    padding: 14px 5px;
-}
+    body {
+      background: #f4f8ff;
+      color: #222;
+      line-height: 1.6;
+    }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 10px;
-    font-weight: bold;
-}
+    header {
+      background: linear-gradient(135deg, #003366, #0879cf);
+      color: white;
+      padding: 25px 15px;
+      text-align: center;
+    }
 
-.hero {
-    background: linear-gradient(135deg, #075078, #1596a5);
-    color: white;
-    text-align: center;
-    padding: 70px 15px;
-}
-
-.hero h2 {
-    font-size: 30px;
-    margin-bottom: 15px;
-}
-
-.hero p {
-    margin: 8px;
-}
-
-section {
-    padding: 40px 20px;
-    max-width: 1000px;
-    margin: auto;
-}
-
-section h2 {
-    text-align: center;
-    color: #073b66;
-    margin-bottom: 25px;
-}
-
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-    gap: 16px;
-}
-
-.item {
-    background: white;
-    padding: 23px 15px;
-    border-radius: 12px;
-    text-align: center;
-    font-weight: bold;
-    box-shadow: 0 3px 10px #00000012;
-}
-
-.item:hover {
-    background: #e3f2fa;
-}
-
-.description {
-    text-align: center;
-    margin-top: 20px;
-}
-
-.contact {
-    background: #e4f2f8;
-    border-radius: 12px;
-    padding: 30px 15px;
-    text-align: center;
-}
-
-.contact p {
-    margin: 12px;
-    font-size: 17px;
-}
-
-.call {
-    display: inline-block;
-    background: #07864c;
-    color: white;
-    padding: 12px 24px;
-    border-radius: 7px;
-    margin: 8px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-footer {
-    background: #052b49;
-    color: white;
-    text-align: center;
-    padding: 22px;
-    margin-top: 30px;
-}
-
-@media(max-width: 500px) {
     header h1 {
-        font-size: 25px;
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+
+    nav {
+      background: #00264d;
+      padding: 13px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
     }
 
     nav a {
-        display: inline-block;
-        margin: 5px;
-        font-size: 14px;
+      color: white;
+      text-decoration: none;
+      margin: 0 13px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0757a6, #1595df);
+      color: white;
+      text-align: center;
+      padding: 75px 20px;
     }
 
     .hero h2 {
-        font-size: 25px;
+      font-size: 35px;
+      margin-bottom: 15px;
     }
-}
-</style>
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #ffcc00;
+      color: #00264d;
+      padding: 12px 25px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 6px;
+    }
+
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      color: #004b87;
+      font-size: 28px;
+      margin-bottom: 25px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px 15px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.09);
+    }
+
+    .card h3 {
+      color: #0066aa;
+      margin-bottom: 10px;
+    }
+
+    .about {
+      background: white;
+    }
+
+    .contact {
+      background: #e3f1ff;
+    }
+
+    .contact a {
+      color: #004b87;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    footer {
+      background: #00264d;
+      color: white;
+      text-align: center;
+      padding: 22px 10px;
+    }
+
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 13px 18px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      z-index: 20;
+    }
+
+    @media(max-width: 600px) {
+      header h1 {
+        font-size: 25px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px 8px;
+        font-size: 14px;
+      }
+
+      .hero h2 {
+        font-size: 27px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
-    <h1>GURU PADHMA TRAVELS</h1>
-    <p>Your Journey, Our Responsibility</p>
-    <p>Safe • Comfortable • Reliable Travel</p>
+  <h1>GURU PADHMA TRAVELS</h1>
+  <p>Your Journey, Our Responsibility</p>
+  <p>Gudur - 524101, Andhra Pradesh</p>
 </header>
 
 <nav>
-    <a href="#home">Home</a>
-    <a href="#destinations">Destinations</a>
-    <a href="#vehicles">Vehicles</a>
-    <a href="#contact">Contact Us</a>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#destinations">Destinations</a>
+  <a href="#contact">Contact</a>
 </nav>
 
 <div class="hero" id="home">
-    <h2>Welcome to Guru Padhma Travels</h2>
-    <p>Enjoy a comfortable and safe journey with us.</p>
-    <p>Local, Outstation and Temple Trips Available</p>
-    <p>Bookings Available for All Destinations</p>
+  <h2>Welcome to Guru Padhma Travels</h2>
+  <p>Safe, Comfortable and Reliable Travel Services</p>
+  <p>Book your next journey with us!</p>
+
+  <a class="btn" href="tel:+918328016559">Call Now</a>
+
+  <a class="btn"
+     href="https://wa.me/919618422885">
+     WhatsApp Us
+  </a>
 </div>
 
-<section id="destinations">
+<section class="about" id="about">
+  <div class="container">
+    <h2>About Us</h2>
+
+    <p>
+      Guru Padhma Travels is based in Gudur,
+      Andhra Pradesh. We provide convenient
+      and comfortable travel services for
+      local and outstation journeys.
+
+      We focus on customer satisfaction,
+      comfortable journeys and reliable service.
+    </p>
+
+    <p style="margin-top:15px">
+      Our Honda Amaze and other available
+      vehicle options help make your journey
+      comfortable.
+    </p>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <h2>Our Services</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Local Trips</h3>
+        <p>Convenient travel within Gudur and nearby areas.</p>
+      </div>
+
+      <div class="card">
+        <h3>Outstation Trips</h3>
+        <p>Travel to different cities with comfort.</p>
+      </div>
+
+      <div class="card">
+        <h3>Temple Trips</h3>
+        <p>Comfortable journeys to popular pilgrimage destinations.</p>
+      </div>
+
+      <div class="card">
+        <h3>Family Travel</h3>
+        <p>Travel arrangements for family journeys.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="destinations">
+  <div class="container">
     <h2>Our Popular Destinations</h2>
 
-    <div class="grid">
-        <div class="item">Tirupati</div>
-        <div class="item">Chennai</div>
-        <div class="item">Nellore</div>
-        <div class="item">Bangalore</div>
-        <div class="item">Arunachalam</div>
-        <div class="item">Kanipakam</div>
-        <div class="item">Sri Kalahasti</div>
-        <div class="item">Sripuram Golden Temple</div>
+    <div class="cards">
+
+      <div class="card">
+        <h3>Tirupati</h3>
+        <p>Gudur to Tirupati travel</p>
+      </div>
+
+      <div class="card">
+        <h3>Chennai</h3>
+        <p>Gudur to Chennai travel</p>
+      </div>
+
+      <div class="card">
+        <h3>Nellore</h3>
+        <p>Gudur to Nellore travel</p>
+      </div>
+
+      <div class="card">
+        <h3>Bangalore</h3>
+        <p>Gudur to Bangalore travel</p>
+      </div>
+
+      <div class="card">
+        <h3>Arunachalam</h3>
+        <p>Temple travel services</p>
+      </div>
+
+      <div class="card">
+        <h3>Kanipakam</h3>
+        <p>Pilgrimage travel services</p>
+      </div>
+
+      <div class="card">
+        <h3>Sri Kalahasti</h3>
+        <p>Temple travel services</p>
+      </div>
+
+      <div class="card">
+        <h3>Sri Puram Golden Temple</h3>
+        <p>Pilgrimage travel services</p>
+      </div>
+
     </div>
+  </div>
 </section>
 
-<section id="vehicles">
-    <h2>Our Available Vehicles</h2>
-
-    <div class="grid">
-        <div class="item">Honda Amaze</div>
-        <div class="item">Sedan Cars</div>
-        <div class="item">SUV Vehicles</div>
-        <div class="item">Other Vehicle Options</div>
-    </div>
-
-    <p class="description">
-        All types of vehicles are available.
-        Contact us for bookings and vehicle details.
-    </p>
-</section>
-
-<section id="contact">
+<section class="contact" id="contact">
+  <div class="container">
     <h2>Contact Us</h2>
 
-    <div class="contact">
-        <h3>GURU PADHMA TRAVELS</h3>
+    <p><strong>Guru Padhma Travels</strong></p>
 
-        <p>📍 Gudur - 524101, Andhra Pradesh, India</p>
+    <p>Location: Gudur - 524101, Andhra Pradesh</p>
 
-        <p>📞 +91 83280 16559</p>
-        <a class="call" href="tel:+918328016559">
-            Call Now
-        </a>
+    <p>Phone 1:
+      <a href="tel:+918328016559">
+        +91 83280 16559
+      </a>
+    </p>
 
-        <p>📞 +91 99121 55591</p>
-        <a class="call" href="tel:+919912155591">
-            Call Now
-        </a>
-    </div>
+    <p>Phone 2:
+      <a href="tel:+919618422885">
+        +91 96184 22885
+      </a>
+    </p>
+
+    <br>
+
+    <a class="btn" href="tel:+919618422885">
+      Contact Now
+    </a>
+
+    <a class="btn"
+       href="https://wa.me/919618422885">
+       Book on WhatsApp
+    </a>
+  </div>
 </section>
 
 <footer>
-    <p>© 2026 Guru Padhma Travels. All Rights Reserved.</p>
-    <p>Gudur, Andhra Pradesh - 524101</p>
+  <p>© 2026 Guru Padhma Travels. All Rights Reserved.</p>
+  <p>Gudur, Andhra Pradesh - 524101</p>
 </footer>
+
+<a class="whatsapp"
+   href="https://wa.me/919618422885">
+   WhatsApp
+</a>
 
 </body>
 </html>
